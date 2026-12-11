@@ -1,6 +1,6 @@
 # Modeling Steam Methane Reforming in Python
 
-Undergraduate research project (CHE411). The goal is to build, step by step, a 1-D model of a **steam methane reforming (SMR)** reactor: a catalyst-packed tube where methane and steam react to form hydrogen. The model predicts how pressure, temperature, conversion and species flows change along the reactor.
+Undergraduate research project. The goal is to build, step by step, a 1-D model of a **steam methane reforming (SMR)** reactor: a catalyst-packed tube where methane and steam react to form hydrogen. The model predicts how pressure, temperature, conversion and species flows change along the reactor.
 
 The work starts with simple textbook packed-bed reactor (PBR) problems and adds physics one piece at a time, until it reaches a non-isothermal, multi-reaction model of an industrial reformer tube.
 
